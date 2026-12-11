@@ -1,0 +1,54 @@
+# Week 1 – Git and GitHub Internship Notes
+
+## 1. Introduction to Git
+Git is a distributed version control system. It helps developers track changes in files, manage project history, and collaborate with other developers.
+
+## 2. Basic Git Concepts
+- Repository: A location where project files and their history are stored.
+- Working Directory: The folder where project files are edited.
+- Staging Area: A place where changes are prepared before committing.
+- Commit: A saved snapshot of project changes.
+- Branch: An independent line of development.
+
+## 3. Git Installation and Configuration
+Git Bash was used as the command-line interface for Git operations.
+
+Important commands:
+- git --version
+- git config --global user.name
+- git config --global user.email
+- git config --list
+
+## 4. Basic Git Commands
+- git init – Initialize a repository.
+- git clone – Copy an existing repository.
+- git status – Check the working directory.
+- git add – Stage file changes.
+- git commit – Save changes.
+- git log – View commit history.
+- git diff – Compare file changes.
+- git pull – Download and integrate remote changes.
+- git push – Upload local commits to GitHub.
+
+## 5. Git File States
+A file can be:
+- Untracked
+- Tracked and unmodified
+- Modified but unstaged
+- Modified and staged
+
+## 6. GitHub Introduction
+GitHub is a web-based platform for hosting Git repositories. It supports collaboration, project management, code sharing, and version control.
+
+## 7. Practical Activities
+During Week 1, I practised:
+- Configuring Git.
+- Accessing my GitHub repository.
+- Checking repository status.
+- Creating and editing README files.
+- Tracking files using Git.
+- Creating commits and pushing changes.
+- Managing .gitignore files.
+
+## 8. Learning Outcomes
+I learned the basic Git workflow, repository management, file tracking, commit history, and how GitHub supports software development collaboration.

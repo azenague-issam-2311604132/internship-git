@@ -4,4 +4,5 @@ I am learning Git and GitHub.
 
 Git Conflict Practice - Version A
 
-Git Conflict Practice - Version BLearning Git Rebase Practice
+Git Conflict Practice - Version B
+Learning Git Rebase Practice

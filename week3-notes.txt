@@ -1,0 +1,23 @@
+WEEK 3: GitHub Issue Management Practice
+
+Objective:
+Learn how GitHub Issues help track and manage project activities.
+
+Tasks Completed:
+1. Created a parent GitHub issue.
+2. Created and linked a sub-issue.
+3. Assigned the issue to myself.
+4. Added a documentation label.
+5. Wrote a progress update.
+6. Changed the issue status to In Progress.
+7. Reviewed and completed the sub-issue.
+8. Completed the parent issue after finishing the sub-issue.
+
+Learning Outcomes:
+- Learned how to create and organize GitHub Issues.
+- Practiced parent and sub-issue relationships.
+- Learned issue assignment and labeling.
+- Practiced writing progress updates.
+- Learned how to track and complete project tasks.
+
+Status: Completed

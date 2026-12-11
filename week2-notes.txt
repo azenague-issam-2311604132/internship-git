@@ -1,0 +1,13 @@
+Week 2 - Git Branching and Collaboration Practice
+
+1. Inspected existing local and remote Git branches.
+2. Created a new feature branch named week2-practice.
+3. Switched from the main branch to week2-practice.
+4. Practiced working independently on a feature branch.
+5. Learned how branches help organize collaborative development.
+
+Commands Practiced:
+git branch
+git branch -a
+git switch -c week2-practice
+git status
